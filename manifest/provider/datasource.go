@@ -10,8 +10,8 @@ import (
 
 	"github.com/hashicorp/terraform-plugin-go/tfprotov5"
 	"github.com/hashicorp/terraform-plugin-go/tftypes"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/morph"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/payload"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/morph"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/payload"
 
 	apierrors "k8s.io/apimachinery/pkg/api/errors"
 	"k8s.io/apimachinery/pkg/api/meta"

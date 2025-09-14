@@ -11,8 +11,8 @@ import (
 	"testing"
 
 	"github.com/hashicorp/go-hclog"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/provider"
-	tfstatehelper "github.com/hashicorp/terraform-provider-kubernetes/manifest/test/helper/state"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/provider"
+	tfstatehelper "github.com/pfcm/terraform-provider-kubernetes/v2/manifest/test/helper/state"
 )
 
 func TestKubernetesManifest_Namespace(t *testing.T) {

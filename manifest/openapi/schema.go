@@ -12,7 +12,7 @@ import (
 
 	"github.com/getkin/kin-openapi/openapi3"
 	"github.com/hashicorp/terraform-plugin-go/tftypes"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest"
 	"github.com/mitchellh/hashstructure"
 )
 

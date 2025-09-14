@@ -9,9 +9,9 @@ import (
 
 	"github.com/hashicorp/terraform-plugin-go/tfprotov5"
 	"github.com/hashicorp/terraform-plugin-go/tftypes"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/morph"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/payload"
-	"github.com/hashicorp/terraform-provider-kubernetes/util"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/morph"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/payload"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/util"
 
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"k8s.io/apimachinery/pkg/apis/meta/v1/unstructured"

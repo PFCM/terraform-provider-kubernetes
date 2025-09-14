@@ -1,4 +1,4 @@
-module github.com/hashicorp/terraform-provider-kubernetes
+module github.com/pfcm/terraform-provider-kubernetes/v2
 
 go 1.24.1
 

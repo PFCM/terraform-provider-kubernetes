@@ -11,8 +11,8 @@ import (
 	"testing"
 
 	"github.com/hashicorp/go-hclog"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/provider"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/test/helper/kubernetes"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/provider"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/test/helper/kubernetes"
 )
 
 func TestKubernetesManifest_InstallCertManager(t *testing.T) {

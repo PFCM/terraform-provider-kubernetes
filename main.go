@@ -16,7 +16,7 @@ import (
 	"github.com/hashicorp/terraform-exec/tfexec"
 	"github.com/hashicorp/terraform-plugin-go/tfprotov5"
 	tf5server "github.com/hashicorp/terraform-plugin-go/tfprotov5/tf5server"
-	"github.com/hashicorp/terraform-provider-kubernetes/internal/mux"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/internal/mux"
 )
 
 const (

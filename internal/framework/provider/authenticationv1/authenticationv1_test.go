@@ -10,8 +10,8 @@ import (
 
 	"github.com/hashicorp/terraform-plugin-testing/echoprovider"
 
-	"github.com/hashicorp/terraform-provider-kubernetes/internal/framework/provider"
-	"github.com/hashicorp/terraform-provider-kubernetes/kubernetes"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/internal/framework/provider"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/kubernetes"
 
 	sdkv2 "github.com/hashicorp/terraform-plugin-sdk/v2/terraform"
 )

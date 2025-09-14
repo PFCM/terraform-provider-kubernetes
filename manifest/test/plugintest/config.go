@@ -9,7 +9,7 @@ import (
 	"os"
 	"strings"
 
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/test/logging"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/test/logging"
 
 	"github.com/hashicorp/go-version"
 	install "github.com/hashicorp/hc-install"

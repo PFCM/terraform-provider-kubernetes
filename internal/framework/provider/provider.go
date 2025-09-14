@@ -13,9 +13,9 @@ import (
 	"github.com/hashicorp/terraform-plugin-framework/provider/schema"
 	"github.com/hashicorp/terraform-plugin-framework/resource"
 	"github.com/hashicorp/terraform-plugin-framework/types"
-	"github.com/hashicorp/terraform-provider-kubernetes/internal/framework/provider/authenticationv1"
-	"github.com/hashicorp/terraform-provider-kubernetes/internal/framework/provider/certificatesv1"
-	pfunctions "github.com/hashicorp/terraform-provider-kubernetes/internal/framework/provider/functions"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/internal/framework/provider/authenticationv1"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/internal/framework/provider/certificatesv1"
+	pfunctions "github.com/pfcm/terraform-provider-kubernetes/v2/internal/framework/provider/functions"
 )
 
 // Ensure KubernetesProvider satisfies various provider interfaces.

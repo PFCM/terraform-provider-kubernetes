@@ -15,7 +15,7 @@ import (
 	"github.com/hashicorp/terraform-plugin-testing/statecheck"
 	"github.com/hashicorp/terraform-plugin-testing/tfjsonpath"
 	"github.com/hashicorp/terraform-plugin-testing/tfversion"
-	"github.com/hashicorp/terraform-provider-kubernetes/internal/mux"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/internal/mux"
 )
 
 var muxFactory = map[string]func() (tfprotov5.ProviderServer, error){

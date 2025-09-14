@@ -11,7 +11,7 @@ import (
 	"strings"
 
 	"github.com/hashicorp/terraform-exec/tfexec"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/test/logging"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/test/logging"
 )
 
 // AutoInitProviderHelper is the main entrypoint for testing provider plugins

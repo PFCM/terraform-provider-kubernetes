@@ -8,7 +8,7 @@ import (
 	"strconv"
 
 	"github.com/hashicorp/terraform-plugin-go/tftypes"
-	"github.com/hashicorp/terraform-provider-kubernetes/manifest/morph"
+	"github.com/pfcm/terraform-provider-kubernetes/v2/manifest/morph"
 )
 
 // FromTFValue converts a Terraform specific tftypes.Value type object
